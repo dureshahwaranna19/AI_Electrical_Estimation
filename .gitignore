@@ -1,0 +1,25 @@
+# Secrets
+.env
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local customer data and vector database
+data/
+uploads/
+exports/
+*.pdf
+*.dwg
+*.dxf
+*.docx
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
